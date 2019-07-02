@@ -27,6 +27,13 @@ ODTU Teknokent, T-BIGG Programıyla Tübitak destekli ARGE Şirketini kurmayı b
  10. **Sözleşme Sureci**
 
  11. **Yuz Okuma Sistemi**
+      Yuz okutmak eğer 4691 sayılı kanundan faydalanıyorsanız sabah ve akşam (giriş çıkış) olmak üzere mecburi yapmanız gereken bir işlem. 
+      Öncelikle bir yüz okuma id'si alıp, binadaki görevli yardımıyla yüzünüzü yanıtıyorsunuz. Bu id Odtü teknokent sitesi management sistemi tarafından size veriliyor. Tabiki herşey iç içe.
+      Bu işlemi başarabilmek için öncelikle şirketinize odtü teknokent tarafından bir ofis-masa verilmesi gerekiyor. Ofisi aldıktan sonra geçici kira sözleşmesi yapıyorsunuz fakat isminize yapılan bu sözleşmenin şirket kurulduktan sonra şirket adına yenilenmesi gerekiyor. 
+      Şirket kuruldu, ticaret sicil gazetesinde yayınlandı ve sözleşme yenilendi diyelim. Artık kurucu haklarınız sistemde aktif ve Odtü Teknokent sisteminde şirket ismini kendi isminizden kurulu şirket ismine güncelleyebileceksiniz. Şirket ismini güncellediniz ve çalışanlarınızın bilgilerini sisteme girdiniz. 
+      Bu giriş bilgisi tamamlandığında elde edeceğiniz yüz okuma id sini kuluçka binasına getirebilir ve yüzünüzü tanımlatabilirsiniz.
+ 
+
 `Sistemin handikapları şu şekilde,   
 *     Girsenizde çıksanız da 'giriş başarılı' diyor.  
 *     Yüzünüzü okuduğunda ya 'teşekkürler ' yada 'giriş başarılı' diyor. İkisi de okuduğuna işaret.  
