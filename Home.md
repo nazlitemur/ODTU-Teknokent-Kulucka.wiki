@@ -6,29 +6,29 @@ Merhaba,
 ODTU Teknokent, T-BIGG Programıyla Tübitak destekli ARGE Şirketini kurmayı başaran 18 girişimciden biriyim. Ofisim ODTU TEKNOKENT- BILIM Binasında bulunuyor. 1 Temmuz itibariyle sözleşmemizi imzalayıp çalışmaya başladık. Tabiki süreçte ister istemez vakit kaybetmenizi sağlayacak çok fazla detay var. Mesai saati dışında dahi arayıp danıştığımız Teknokent ekibine teşekkür ederim. Her konuda destek olmalaya çalışmalarına rağmen, onlardan kaçmayı başaran bazı detaylar mevcut. Elimden geldiğince bizi bloklayan bu procedural detayları paylaşmaya çalışacağım.
 İyi Okumalar :D 
 
-**ODTU Teknokent T-BIGG Başvuru Süreci**
+ 1. **ODTU Teknokent T-BIGG Başvuru Süreci**
 
-**ODTU Teknokent Proje Sunumu**
+ 2. **ODTU Teknokent Proje Sunumu**
 
-**TUBITAK Sunumu**
+ 3. **TUBITAK Sunumu**
 
-**Sonucların Acıklanması**
+ 4. **Sonucların Acıklanması**
 
-**Şirket Kuruluşu**
+ 5. **Şirket Kuruluşu**
 
-**Banka Islemleri**
+ 6. **Banka Islemleri**
 
-**Muhasebeci Secimi**
+ 7. **Muhasebeci Secimi**
 
-**Faydalı Programlar / Yazılımlar**
+ 8. **Faydalı Programlar / Yazılımlar**
 
-**İşe Alımların Planlanması**
+ 9. **İşe Alımların Planlanması**
 
-**Sözleşme Sureci**
+ 10. **Sözleşme Sureci**
 
-**Yuz Okuma Sistemi**
+ 11. **Yuz Okuma Sistemi**
 
-**Nakit Desteğin Gelişi**
+ 12. **Nakit Desteğin Gelişi**
 
 **KRITIK ONEMLI DETAYLAR**
 
