@@ -27,6 +27,11 @@ ODTU Teknokent, T-BIGG Programıyla Tübitak destekli ARGE Şirketini kurmayı b
  10. **Sözleşme Sureci**
 
  11. **Yuz Okuma Sistemi**
+Sistemin handikapları şu şekilde,
+1- Girsenizde çıksanız da 'giriş başarılı' diyor
+2- Yüzünüzü okuduğunda ya 'teşekkürler ' yada 'giriş başarılı' diyor. İkisi de okuduğuna işaret.
+3- Girdi çıktı olayından sakınmak için suratınızı gösterin, mesajı duyun ve suratınızı tekrar yaklaştırmayın
+4- Sistem 4 kez veri okuyormuş makineden, gün içinde kontrol etmenizi tavsiye ederim.
 
  12. **Nakit Desteğin Gelişi**
 
